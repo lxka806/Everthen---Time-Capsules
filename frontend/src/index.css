@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #100f0d;
+  --color-ink-soft: #171511;
+  --color-ink-card: #1e1b16;
+  --color-ink-raised: #26221b;
+  --color-cream: #ede5d7;
+  --color-cream-soft: #c8c0b4;
+  --color-cream-muted: #938a7b;
+  --color-gold: #b89a6a;
+  --color-gold-light: #d5b77e;
+  --color-warning: #fb7185;
+  --color-success: #9dbba8;
+  --color-hair: rgb(237 229 215 / 12%);
+  --tracking-label: 0.22em;
+  --animate-scroll-pulse: scroll-pulse 2s ease-in-out infinite;
+
+  @keyframes scroll-pulse {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(5px);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  @apply bg-ink text-cream font-sans antialiased;
+}
+
+::selection {
+  background: rgba(184, 154, 106, 0.3);
+  color: #ede5d7;
+}
+
+/* Elegant thin scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #100f0d; }
+::-webkit-scrollbar-thumb { background: #27221b; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3226; }
