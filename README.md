@@ -162,20 +162,6 @@ The application should now be available at the local development URL provided by
 
 Add screenshots of your application here to showcase its design and functionality.
 
-```text
-docs/
-└── screenshots/
-    ├── homepage.png
-    ├── dashboard.png
-    ├── profile.png
-    └── capsules.png
-```
-
-Example:
-
-```md
-![EVERTHEN Homepage](docs/screenshots/homepage.png)
-```
 
 ## Project Goals
 
